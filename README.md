@@ -103,6 +103,10 @@ GitHub: [@snehahahuh](https://github.com/snehahahuh)
 
 [POCKEXA – GitHub Repository](https://github.com/snehahahuh/POCKEXA)
 
+## 🌐 Live Demo
+
+[Visit POCKEXA](https://pockexa.vercel.app)
+
 ---
 
 *Built with React, TypeScript, and Firebase.*
