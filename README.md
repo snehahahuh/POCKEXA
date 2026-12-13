@@ -1,75 +1,108 @@
-# React + TypeScript + Vite
+# POCKEXA – Smart Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Track your expenses. Manage your budget. Build better saving habits.**
 
-Currently, two official plugins are available:
+POCKEXA is a smart expense tracking web application designed to help users manage their daily finances, monitor spending, and track their savings in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Dashboard:** Get an overview of your financial activity.
+- **Expense Management:** Add, view, and delete daily transactions.
+- **Monthly Reports:** Monitor monthly spending patterns.
+- **My Savings:** Keep track of your savings goals.
+- **Budget Management:** Manage your spending budget.
+- **User Authentication:** Secure user login and account access using Firebase Authentication.
+- **Cloud Database:** Store user-specific financial data using Cloud Firestore.
+- **Persistent Data:** Access saved transactions even after refreshing the application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| TypeScript | Type-safe development |
+| Vite | Development and build tool |
+| Firebase Authentication | User authentication |
+| Cloud Firestore | Cloud database |
+| CSS | Application styling |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Follow these steps to run POCKEXA locally.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 1. Clone the repository
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+git clone https://github.com/snehahahuh/POCKEXA.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+### 2. Navigate to the project directory
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd POCKEXA
 ```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Firebase
+
+Create a Firebase project and enable:
+- Firebase Authentication
+- Cloud Firestore
+
+Configure your Firebase web app settings in `src/firebase.ts`.
+
+**Important:** Never upload Firebase Admin credentials or private service account keys. Configure appropriate Firestore Security Rules to protect user data.
+
+### 5. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## Project Structure
+
+```text
+POCKEXA/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── App.css
+│   ├── Auth.tsx
+│   ├── Settings.css
+│   ├── firebase.ts
+│   ├── index.css
+│   └── main.tsx
+├── .gitignore
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+```
+
+## Future Improvements
+
+- Interactive spending analytics
+- Enhanced savings goals
+- Exportable monthly expense reports
+- Improved mobile responsiveness
+
+## Author
+
+**Sneha Shinde**
+
+GitHub: [@snehahahuh](https://github.com/snehahahuh)
+
+## Repository
+
+[POCKEXA – GitHub Repository](https://github.com/snehahahuh/POCKEXA)
+
+---
+
+*Built with React, TypeScript, and Firebase.*
