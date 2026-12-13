@@ -1,0 +1,971 @@
+
+/* =================================
+   POCKEXA - CLEAN SETTINGS DESIGN
+================================= */
+
+.settings-card {
+  display: block;
+  padding: 20px;
+  margin-bottom: 14px;
+  border: 1px solid #e3ece5;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.settings-welcome {
+  min-height: 76px;
+  padding: 18px 22px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+}
+
+.settings-welcome h1 {
+  margin-bottom: 4px;
+  font-size: 20px;
+}
+
+.settings-welcome p {
+  font-size: 13px;
+}
+
+.settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 15px;
+}
+
+.settings-card-heading h3 {
+  margin: 0 0 4px;
+  color: #123c32;
+  font-size: 16px;
+}
+
+.settings-card-heading .section-subtitle,
+.settings-card .section-subtitle {
+  margin: 0;
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.settings-icon {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #eaf4ee;
+  font-size: 18px;
+}
+
+.settings-info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eaf0eb;
+  color: #718078;
+  font-size: 13px;
+}
+
+.settings-info-row strong {
+  color: #123c32;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.settings-account-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 10px;
+}
+
+.settings-account-actions .small-action {
+  margin: 0;
+}
+
+.settings-logout {
+  margin-left: 8px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.settings-inline-form {
+  display: grid;
+  grid-template-columns: 150px minmax(150px, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 7px;
+}
+
+.settings-inline-form label,
+.settings-card > label:not(.settings-toggle),
+.settings-label {
+  color: #52665c;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.settings-inline-form input,
+.settings-card > input {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 11px;
+  border: 1px solid #dce8de;
+  border-radius: 9px;
+  background: #fff;
+  color: #123c32;
+  font-size: 14px;
+}
+
+.settings-inline-form button {
+  min-height: 40px;
+  padding: 9px 14px;
+  white-space: nowrap;
+}
+
+.settings-help {
+  display: block;
+  margin-top: 8px;
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.settings-subsection {
+  margin-top: 17px;
+  padding-top: 15px;
+  border-top: 1px solid #eaf0eb;
+}
+
+.settings-subsection h4 {
+  margin: 0 0 6px;
+  color: #123c32;
+  font-size: 14px;
+}
+
+.weekday-picker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 13px;
+}
+
+.weekday-picker .settings-label {
+  width: 100%;
+}
+
+.weekday-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 7px 11px;
+  border: 1px solid #dce8de;
+  border-radius: 9px;
+  background: #fafcfa;
+  color: #315647;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.weekday-option input {
+  accent-color: #236b55;
+}
+
+.holiday-form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 10px 0;
+}
+
+.holiday-form input {
+  min-height: 39px;
+  max-width: 230px;
+  padding: 8px 10px;
+  border: 1px solid #dce8de;
+  border-radius: 9px;
+}
+
+.holiday-form button {
+  min-height: 39px;
+  padding: 8px 13px;
+}
+
+.holiday-list {
+  display: grid;
+  gap: 7px;
+  margin-top: 9px;
+}
+
+.holiday-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 39px;
+  padding: 7px 11px;
+  border-radius: 9px;
+  background: #f7faf7;
+}
+
+.holiday-item button {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.category-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.category-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: #eaf4ee;
+  color: #236b55;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.category-chip button {
+  width: 20px;
+  height: 20px;
+  border: 0;
+  border-radius: 50%;
+  background: #d4e9dc;
+  color: #236b55;
+  cursor: pointer;
+}
+
+.settings-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eaf0eb;
+  cursor: pointer;
+}
+
+.settings-toggle span {
+  display: grid;
+  gap: 4px;
+}
+
+.settings-toggle strong {
+  color: #244c3d;
+  font-size: 13px;
+}
+
+.settings-toggle small {
+  color: #718078;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Toggle switch */
+.settings-toggle input {
+  appearance: none;
+  position: relative;
+  width: 40px;
+  height: 23px;
+  flex: 0 0 40px;
+  margin: 0;
+  border: 1px solid #b9cfc1;
+  border-radius: 999px;
+  background: #e3ebe5;
+  cursor: pointer;
+  transition: background .2s ease;
+}
+
+.settings-toggle input::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px #123c3226;
+  transition: transform .2s ease;
+}
+
+.settings-toggle input:checked {
+  background: #236b55;
+  border-color: #236b55;
+}
+
+.settings-toggle input:checked::before {
+  transform: translateX(17px);
+}
+
+.settings-toggle input:focus-visible {
+  outline: 3px solid #85c9a8;
+  outline-offset: 2px;
+}
+
+.notification-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 13px;
+}
+
+.notification-actions .settings-help {
+  margin: 0;
+}
+
+.backup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.backup-actions .add-expense-btn,
+.backup-actions label {
+  min-height: 38px;
+  padding: 9px 14px;
+  font-size: 13px;
+}
+
+.backup-actions label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  color: white;
+  font-weight: 650;
+}
+
+.about-card {
+  margin-bottom: 24px;
+}
+
+/* =================================
+   DARK MODE
+================================= */
+
+.app.dark-theme {
+  background: #101d19;
+  color: #e5f1e9;
+}
+
+.dark-theme .main-content {
+  background: #101d19;
+}
+
+.dark-theme .topbar h2,
+.dark-theme .transactions h2,
+.dark-theme .budget-section h2,
+.dark-theme .settings-card-heading h3,
+.dark-theme .settings-subsection h4 {
+  color: #e5f1e9;
+}
+
+.dark-theme .topbar p,
+.dark-theme .section-subtitle,
+.dark-theme .settings-help,
+.dark-theme .settings-info-row {
+  color: #a7bdb0;
+}
+
+.dark-theme .settings-card,
+.dark-theme .stat-card,
+.dark-theme .transactions,
+.dark-theme .budget-section,
+.dark-theme .settings-panel,
+.dark-theme .report-chart,
+.dark-theme .insight-card {
+  background: #192b24;
+  border-color: #2b4639;
+  color: #e5f1e9;
+}
+
+.dark-theme .settings-info-row strong,
+.dark-theme .settings-toggle strong {
+  color: #e5f1e9;
+}
+
+.dark-theme .settings-icon,
+.dark-theme .category-chip,
+.dark-theme .weekday-option,
+.dark-theme .holiday-item,
+.dark-theme .empty-message {
+  background: #223b30;
+  color: #cdebdd;
+  border-color: #345544;
+}
+
+.dark-theme .settings-inline-form input,
+.dark-theme .settings-card > input,
+.dark-theme .holiday-form input,
+.dark-theme .transaction-filters input,
+.dark-theme .transaction-filters select {
+  background: #14231d;
+  color: #e5f1e9;
+  border-color: #345544;
+}
+
+.dark-theme .settings-toggle,
+.dark-theme .settings-info-row,
+.dark-theme .settings-subsection,
+.dark-theme .expense-item {
+  border-color: #2b4639;
+}
+
+.dark-theme .settings-toggle input {
+  background: #34483d;
+  border-color: #547260;
+}
+
+.dark-theme .settings-toggle input:checked {
+  background: #48a982;
+  border-color: #48a982;
+}
+
+.dark-theme .welcome {
+  box-shadow: none;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 760px) {
+  .settings-card {
+    padding: 15px;
+  }
+
+  .settings-welcome {
+    padding: 15px 16px;
+  }
+
+  .settings-inline-form {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .settings-inline-form button {
+    width: 100%;
+  }
+
+  .settings-info-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .settings-info-row strong {
+    text-align: left;
+  }
+
+  .holiday-form {
+    align-items: stretch;
+  }
+
+  .holiday-form input {
+    max-width: none;
+    flex: 1 1 180px;
+  }
+
+  .settings-logout {
+    margin: 10px 0 0;
+  }
+}
+
+/* =================================
+   POCKEXA SETTINGS - UI UPGRADE
+================================= */
+
+.settings-panel.settings-card {
+  display: block;
+  width: 100%;
+  padding: 25px;
+  margin-bottom: 20px;
+  border: 1px solid #E2ECE5;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 0 5px 18px rgba(18, 60, 50, 0.045);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.settings-panel.settings-card:hover {
+  box-shadow: 0 9px 25px rgba(18, 60, 50, 0.075);
+}
+
+.settings-card-heading {
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.settings-card-heading h3 {
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: -.3px;
+  color: #123C32;
+}
+
+.settings-card-heading .section-subtitle {
+  margin-top: 5px;
+  color: #829188;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.settings-icon {
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  border-radius: 14px;
+  background: #EAF4EE;
+  font-size: 21px;
+}
+
+.settings-info-row {
+  padding: 15px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #EDF2EE;
+}
+
+.settings-info-row:last-child {
+  border-bottom: 0;
+}
+
+.settings-info-row strong {
+  color: #244C3D;
+  font-weight: 700;
+}
+
+.settings-inline-form {
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.settings-inline-form label,
+.settings-label {
+  margin-bottom: 7px;
+  color: #36594A;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.settings-inline-form input,
+.settings-card > input,
+.holiday-form input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 13px;
+  border: 1px solid #DCE8DE;
+  border-radius: 11px;
+  background: #FAFCFA;
+  color: #123C32;
+  font-size: 13px;
+  outline: none;
+  transition: border .2s, box-shadow .2s;
+}
+
+.settings-inline-form input:focus,
+.settings-card > input:focus,
+.holiday-form input:focus {
+  border-color: #48A982;
+  box-shadow: 0 0 0 3px rgba(72, 169, 130, .12);
+}
+
+.settings-inline-form button,
+.notification-actions button {
+  min-height: 42px;
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 10px;
+  background: #236B55;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.settings-inline-form button:hover,
+.notification-actions button:hover {
+  background: #174D3D;
+  transform: translateY(-1px);
+}
+
+.settings-help {
+  color: #84938A;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.settings-subsection {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #EAF0EB;
+}
+
+.settings-subsection h4 {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 750;
+  color: #123C32;
+}
+
+.weekday-picker {
+  gap: 9px;
+  margin-top: 16px;
+}
+
+.weekday-option {
+  padding: 9px 13px;
+  border: 1px solid #DCE8DE;
+  border-radius: 10px;
+  background: #F8FBF8;
+  transition: all .2s;
+}
+
+.weekday-option:hover {
+  border-color: #48A982;
+  background: #EAF4EE;
+}
+
+.weekday-option input {
+  accent-color: #236B55;
+}
+
+.category-chip-list {
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.category-chip {
+  padding: 9px 12px;
+  border: 1px solid #D9EADF;
+  border-radius: 30px;
+  background: #EDF6F0;
+  color: #236B55;
+  font-size: 12px;
+}
+
+.category-chip button {
+  transition: all .2s;
+}
+
+.category-chip button:hover {
+  background: #236B55;
+  color: white;
+}
+
+.settings-toggle {
+  padding: 17px 0;
+  border-bottom: 1px solid #EDF2EE;
+}
+
+.settings-toggle:last-child {
+  border-bottom: 0;
+}
+
+.settings-toggle span {
+  gap: 5px;
+}
+
+.settings-toggle strong {
+  color: #244C3D;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.settings-toggle small {
+  color: #87958C;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Better switch controls */
+.settings-toggle input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  width: 42px;
+  min-width: 42px;
+  height: 24px;
+  min-height: 24px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 30px;
+  background: #D5DED8;
+  cursor: pointer;
+  transition: background .25s;
+}
+
+.settings-toggle input[type="checkbox"]::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,.18);
+  transition: transform .25s;
+}
+
+.settings-toggle input[type="checkbox"]:checked {
+  background: #48A982;
+}
+
+.settings-toggle input[type="checkbox"]:checked::before {
+  transform: translateX(18px);
+}
+
+.settings-toggle input[type="checkbox"]:focus-visible {
+  outline: 3px solid rgba(72,169,130,.25);
+  outline-offset: 3px;
+}
+
+.notification-actions,
+.backup-actions {
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.backup-actions .add-expense-btn {
+  border-radius: 11px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all .2s;
+}
+
+.backup-actions .add-expense-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(18,60,50,.12);
+}
+
+.about-card {
+  margin-bottom: 35px;
+}
+
+/* DARK MODE */
+.app.dark-theme .settings-panel.settings-card {
+  background: #192B24;
+  border-color: #2B4639;
+  box-shadow: none;
+}
+
+.dark-theme .settings-card-heading h3,
+.dark-theme .settings-subsection h4 {
+  color: #E5F1E9;
+}
+
+.dark-theme .settings-card-heading .section-subtitle,
+.dark-theme .settings-help {
+  color: #A7BDB0;
+}
+
+.dark-theme .settings-info-row {
+  border-color: #2B4639;
+  color: #A7BDB0;
+}
+
+.dark-theme .settings-info-row strong,
+.dark-theme .settings-toggle strong {
+  color: #E5F1E9;
+}
+
+.dark-theme .settings-inline-form input,
+.dark-theme .settings-card > input,
+.dark-theme .holiday-form input {
+  background: #14231D;
+  border-color: #345544;
+  color: #E5F1E9;
+}
+
+.dark-theme .settings-subsection,
+.dark-theme .settings-toggle {
+  border-color: #2B4639;
+}
+
+.dark-theme .weekday-option,
+.dark-theme .category-chip {
+  background: #223B30;
+  border-color: #345544;
+  color: #CDEBDD;
+}
+
+.dark-theme .settings-icon {
+  background: #223B30;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+  .settings-panel.settings-card {
+    padding: 17px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+  }
+
+  .settings-card-heading {
+    gap: 12px;
+  }
+
+  .settings-icon {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+    font-size: 18px;
+  }
+
+  .settings-inline-form {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .settings-info-row {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .settings-info-row strong {
+    text-align: right;
+  }
+
+  .backup-actions {
+    flex-direction: column;
+  }
+
+  .backup-actions button,
+  .backup-actions label {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .notification-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* POCKEXA - MOBILE SETTINGS */
+@media (max-width: 600px) {
+  .settings-panel.settings-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+  }
+
+  .settings-card-heading {
+    align-items: flex-start;
+    gap: 11px;
+  }
+
+  .settings-card-heading h3 {
+    font-size: 15px;
+  }
+
+  .settings-card-heading .section-subtitle {
+    font-size: 11px;
+  }
+
+  .settings-icon {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+    border-radius: 11px;
+  }
+
+  .settings-toggle {
+    gap: 10px;
+    padding: 15px 0;
+  }
+
+  .settings-toggle span {
+    min-width: 0;
+  }
+
+  .settings-toggle strong {
+    font-size: 12px;
+  }
+
+  .settings-toggle small {
+    font-size: 10px;
+  }
+
+  .settings-toggle input[type="checkbox"] {
+    flex-shrink: 0;
+  }
+
+  .settings-inline-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .settings-inline-form > * {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .weekday-picker {
+    gap: 7px;
+  }
+
+  .weekday-option {
+    padding: 8px 10px;
+  }
+
+  .category-chip-list {
+    gap: 7px;
+  }
+
+  .notification-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .backup-actions {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .backup-actions button,
+  .backup-actions label {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .settings-info-row {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .settings-info-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .about-card {
+    margin-bottom: 20px;
+  }
+}
