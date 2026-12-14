@@ -1326,6 +1326,49 @@ if (monthlyTotal === 0) {
           </>
         )}
       </main>
+
+      <nav className="mobile-bottom-nav" aria-label="Main navigation">
+        <button
+          type="button"
+          className={page === 'Dashboard' ? 'active' : ''}
+          onClick={() => setPage('Dashboard')}
+          aria-label="Dashboard"
+        >
+          <span>▦</span><small>Home</small>
+        </button>
+        <button
+          type="button"
+          className={page === 'Transactions' ? 'active' : ''}
+          onClick={() => setPage('Transactions')}
+          aria-label="Transactions"
+        >
+          <span>↗</span><small>Transactions</small>
+        </button>
+        <button
+          type="button"
+          className={page === 'Monthly Reports' ? 'active' : ''}
+          onClick={() => setPage('Monthly Reports')}
+          aria-label="Monthly Reports"
+        >
+          <span>◷</span><small>Reports</small>
+        </button>
+        <button
+          type="button"
+          className={page === 'My Savings' ? 'active' : ''}
+          onClick={() => setPage('My Savings')}
+          aria-label="My Savings"
+        >
+          <span>◎</span><small>Savings</small>
+        </button>
+        <button
+          type="button"
+          className={page === 'Settings' ? 'active' : ''}
+          onClick={() => setPage('Settings')}
+          aria-label="Settings"
+        >
+          <span>⚙</span><small>Settings</small>
+        </button>
+      </nav>
     </div>
   )
 }
